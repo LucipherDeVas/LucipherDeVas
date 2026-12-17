@@ -1,1 +1,1 @@
-![Persona 4 meme](https://tenor.com/es/view/izanagi-persona-4-gif-12841398027480306268)
+![Izanagi Persona 4](https://media1.tenor.com/m/sjXPeCddklwAAAAC/izanagi-persona-4.gif)
