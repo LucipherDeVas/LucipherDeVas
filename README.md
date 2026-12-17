@@ -1,1 +1,1 @@
-![Persona 5 meme](https://media1.tenor.com/m/Os-vKybys2QAAAAC/persona-persona5.gif)
+![Persona 4 meme](https://tenor.com/es/view/izanagi-persona-4-gif-12841398027480306268)
